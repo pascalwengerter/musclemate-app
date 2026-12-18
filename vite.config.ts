@@ -13,6 +13,9 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: "autoUpdate",
+      workbox: {
+        globPatterns: ["**/*.{js,css,html,png,svg,ico,ttf,mp3}"],
+      },
       manifest: {
         name: "MuscleMate",
         short_name: "MuscleMate",
