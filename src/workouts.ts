@@ -5,7 +5,7 @@ export const availableWorkouts: Workout[] = [
     title: "Classic Workout",
     defaultDuration: {
       active: 30,
-      rest: 10,
+      rest: 7,
     },
     exercises: [
       {
@@ -50,7 +50,7 @@ export const availableWorkouts: Workout[] = [
     title: "Butt Buster",
     defaultDuration: {
       active: 30,
-      rest: 10,
+      rest: 7,
     },
     exercises: [
       {
